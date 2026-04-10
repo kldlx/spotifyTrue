@@ -27,4 +27,4 @@ Este projeto foi fundamental para entender:
 ## 🔧 Como visualizar
 1. Faça o download ou clone este repositório:
    ```bash
-   git clone [https://github.com/kldlx/NOME-DO-REPOSITORIO.git](https://github.com/kldlx/NOME-DO-REPOSITORIO.git)
+   git clone https://github.com/kldlx/spotifyTrue.git
